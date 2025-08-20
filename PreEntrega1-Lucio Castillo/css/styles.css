@@ -1,0 +1,291 @@
+
+/* ================== TEXTOS ================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Intel+One+Mono:ital,wght@0,300..700;1,300..700&family=Pixelify+Sans:wght@400..700&display=swap');
+
+@font-face {
+
+    font-family:"embed code";
+
+    src: url(../assets/FONTS/game_over.ttf);
+}
+
+h1{ 
+    color: white; 
+}
+#para_ti_id{
+  color: white;
+}
+h2{
+    color: rgb(0, 255, 242);
+}
+
+h3{
+    color: black;
+}
+
+body{
+
+  font-family: "Intel One Mono", monospace;
+
+  font-optical-sizing: auto;
+
+  font-weight: 400;
+
+  font-style: normal;
+
+}
+
+ul{
+
+      display: flex;
+
+    flex-direction: row;
+
+    justify-content: space-evenly;
+
+}
+
+
+
+/* ================== HEADER ================== */
+
+
+header{
+
+  display: flex;
+
+  justify-content:space-between;
+
+  align-items:center;
+
+  padding: 15px 30px;
+
+  background-color:rgb(11, 29, 31);
+
+  color:white;
+
+  flex-direction: column;
+
+  align-items: stretch;
+
+}
+
+/* ================== Botones ================== */
+
+nav ul {
+
+    list-style: none;  
+    padding: 0;      
+    margin: 0;
+    display: flex;     
+    flex-wrap: wrap;   
+    gap: 10px;         
+}
+
+nav ul li a {
+    display: flex;              
+    align-items: center;
+    justify-content: center;
+    width: 150px;
+    height: auto;
+    background-color: #123e4c;     
+    color: white;              
+    text-decoration: none;      
+    border-radius: 5px;          
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: #567bab; 
+
+}
+
+nav ul li:first-child a {
+
+  font-weight: bold;
+
+}
+
+nav ul li:nth-child(2) a {
+
+  font-weight: bold;
+
+  color: chocolate;
+}
+
+nav ul li:nth-child(3) a {
+
+  font-weight: bold;
+
+}
+
+nav ul li:nth-child(4) a {
+  
+  font-weight: bold;
+
+  color: #00ffcc;
+
+}
+
+nav ul li:nth-child(5) a {
+  
+  font-weight: bold;
+
+}
+
+nav ul li:nth-child(6) a {
+  
+  font-weight: bold;
+
+  color:chocolate;
+  
+}
+
+
+nav ul li:last-child a  {
+
+  font-weight: bold;
+
+}
+ 
+
+
+nav ul li a:focus {
+  outline: 2px solid #ff4444;
+  outline-offset: 4px;
+}
+
+h1::before {
+  content: "¡";
+  color: white;
+}
+h1::after {
+  content: "!";
+  color:white
+}
+
+.video-card h3::first-letter {
+  font-size: 24px;
+  color: #ff4444;
+}
+
+/* ================== IMÁGENES ================== */
+
+#comunidad{
+
+  width: 60%;
+
+  height: auto;
+}
+
+#logo_respawn{
+
+  width: 350px;
+
+  height: auto;
+}
+
+#persona_pensativa{
+
+  width: 5%;
+
+  height: auto;
+}
+
+#categorias2{
+
+  width: 60%;
+
+  height: auto;
+}
+
+#ayuda{
+
+  width: 15%;
+
+  height: auto;
+}
+
+/* ================== Fondo =================== */
+
+.mi_fondo {
+
+  min-height:auto;
+
+  margin: 0%;
+
+  background-image: url(../assets/img/mi_fondo.png);
+
+  background-size:cover;
+
+  background-position:center;
+
+  background-repeat: no-repeat;
+
+  background-attachment: fixed;
+
+}
+
+
+/* ================== VIDEOS ================== */
+
+ .video-grid {
+
+  display: grid;
+
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+
+  gap: 20px;
+
+  padding: 20px;
+
+}
+
+.video-card {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 10px;
+
+}
+
+.video-card video {
+
+  width: 100%;
+
+  border-radius: 10px;
+
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+
+}
+
+.video-card h3 {
+
+  font-size: 16px;
+
+  margin: 0;
+
+  color: #fff;
+
+}
+
+/* ================== Media Queries ================== */
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #logo_respawn {
+    width: 200px;
+  }
+}
