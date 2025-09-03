@@ -1,0 +1,173 @@
+/* ================== TEXTOS ================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Intel+One+Mono:ital,wght@0,300..700;1,300..700&family=Pixelify+Sans:wght@400..700&display=swap');
+
+@font-face {
+
+    font-family:"embed code";
+
+    src: url(../assets/FONTS/game_over.ttf);
+}
+
+/* ================== VARIABLES ================== */
+
+$secondary-color: #567bab;
+$highlight-color: #ff4444;
+$bg-dark: rgb(11, 29, 31);
+
+$font-main: "Intel One Mono", monospace;
+$font-alt: "Pixelify Sans", sans-serif;
+
+
+/* ================== MEZCLAS ================== */
+
+@mixin flex-center($direction: row, $gap: 0) {
+  display: flex;
+  flex-direction: $direction;
+  justify-content: center;
+  align-items: center;
+  gap: $gap;
+}
+
+@mixin button-style($bg-color, $text-color: white) {
+  background-color: $bg-color;
+  color: $text-color;
+  border-radius: 5px;
+  padding: 10px 15px;
+  text-decoration: none;
+  transition: 0.3s;
+
+  &:hover {
+    background-color: lighten($bg-color, 10%);
+  }
+}
+
+@mixin responsive($breakpoint) {
+  @if $breakpoint == tablet {
+    @media (max-width: 768px) { @content; }
+  }
+  @else if $breakpoint == mobile {
+    @media (max-width: 480px) { @content; }
+  }
+}
+
+
+/* ================== EXTEND ================== */
+%card-style {
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+  transition: transform 0.3s;
+}
+
+
+/* ================== BASE ================== */
+body {
+  font-family: $font-main;
+  margin: 0;
+  padding: 0;
+  background: $bg-dark;
+  color: white;
+}
+
+h1, h2, h3 { margin: 0; }
+
+
+/* ================== HEADER ================== */
+header {
+  @include flex-center(column);
+  padding: 15px 30px;
+  background-color: $bg-dark;
+
+  nav {
+    ul {
+      @include flex-center(row, 10px);
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      flex-wrap: wrap;
+
+      li {
+        a {
+          @include button-style($primary-color);
+          width: 150px;
+          text-align: center;
+          font-weight: bold;
+
+          &:focus {
+            outline: 2px solid $highlight-color;
+            outline-offset: 4px;
+          }
+        }
+
+        &:nth-child(2) a { color: chocolate; }
+        &:nth-child(4) a { color: #00ffcc; }
+        &:nth-child(6) a { color: chocolate; }
+      }
+    }
+  }
+}
+
+#logo_respawn {
+  width: 350px;
+  height: auto;
+}
+
+
+/* ================== MAIN ================== */
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 20px;
+
+  .video-card {
+    @include flex-center(column, 10px);
+
+    video {
+      width: 100%;
+      @extend %card-style;
+
+      &:hover {
+        transform: scale(1.05);
+      }
+    }
+
+    h3 {
+      font-size: 16px;
+      margin: 0;
+      color: #fff;
+
+      &::first-letter {
+        font-size: 24px;
+        color: $highlight-color;
+      }
+    }
+  }
+}
+
+
+/* ================== FOOTER ================== */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: darken($bg-dark, 5%);
+  font-size: 14px;
+}
+
+
+/* ================== MEDIA ================== */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #logo_respawn {
+    width: 200px;
+  }
+}
