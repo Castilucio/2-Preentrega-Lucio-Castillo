@@ -1,9 +1,3 @@
-/* Error: Undefined variable.
- *    ,
- * 91 |           @include button-style($primary-color);
- *    |                                 ^^^^^^^^^^^^^^
- *    '
- *   scss\estilos.scss 91:33  root stylesheet */
 
 body::before {
   font-family: "Source Code Pro", "SF Mono", Monaco, Inconsolata, "Fira Mono",
@@ -13,5 +7,5 @@ body::before {
   padding: 1em;
   margin-bottom: 1em;
   border-bottom: 2px solid black;
-  content: "Error: Undefined variable.\a    \2577 \a 91 \2502            @include button-style($primary-color);\d\a    \2502                                  ^^^^^^^^^^^^^^\a    \2575 \a   scss\\estilos.scss 91:33  root stylesheet";
+                     
 }
